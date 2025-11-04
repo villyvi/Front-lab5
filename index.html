@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Пилипчук Вікторія, IO-32 — Лабораторна №5, варіант 6</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Лабораторна робота №5</h1>
+  <h2>Тема: JavaScript. Події. Регулярні вирази</h2>
+  <h3>Варіант 6</h3>
+
+  <div class="form-wrapper">
+    <form id="studentForm" novalidate>
+      <label class="field-label">ПІБ:
+        <input type="text" id="pib" placeholder="Прізвище І.О." autocomplete="off">
+      </label>
+
+      <label class="field-label">Дата народження:
+        <input type="text" id="birth" placeholder="дд.мм.рррр">
+      </label>
+
+      <label class="field-label">Адреса:
+        <input type="text" id="address" placeholder="м. Київ">
+      </label>
+
+      <label class="field-label">E-mail:
+        <input type="email" id="email" placeholder="example@gmail.com">
+      </label>
+
+      <label class="field-label">Telegram:
+        <input type="text" id="telegram" placeholder="@username">
+      </label>
+
+      <div class="form-actions">
+        <button type="button" id="checkForm">Підтвердити</button>
+        <button type="button" id="clearForm">Очистити</button>
+      </div>
+    </form>
+
+    <aside id="infoPanel" aria-live="polite">
+      <h4>Введена інформація</h4>
+      <div id="infoContent" class="info-card">
+        <p class="placeholder">Після успішної перевірки тут з'явиться інформація...</p>
+      </div>
+    </aside>
+  </div>
+
+  <hr>
+
+  <section id="table-section">
+    <h2>Завдання 2. Робота з подіями</h2>
+    <div class="controls">
+      <label>Виберіть колір:
+        <input type="color" id="colorPicker" value="#ff00ff">
+      </label>
+      <p class="note">Події застосовуються для клітинки з номером <strong>6</strong>.</p>
+    </div>
+
+    <table id="colorTable" aria-label="Таблиця 6 на 6"></table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
